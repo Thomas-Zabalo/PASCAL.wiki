@@ -11,16 +11,16 @@ réalise la sauvegarde des albums dans le fichier.
 
 
 ### Etape 1 (Conception globale)
-1. Définir les types de données nécessaires ;
-2. Définir l’analyse descendante.
+1. Définir les `types` de données nécessaires ;
+2. Définir l’`analyse descendante`.
 
 ### Etape 2 (Conception détaillée)
-1. Ecrire en pseudo code les sous-programmes manipulant des fichiers.
+1. Ecrire en `pseudo code` les sous-programmes manipulant des fichiers.
 
 ### Etape 3 (Conception détaillée -v tableau dynamique)
-1. Réécrire le type correspondant à l’ensemble d’albums pour que ceux-ci
-soient stockés dans un tableau dynamique,
-2. Réécrire  en pseudo code les sous-programmes manipulant des fichiers.
+1. `Réécrire le type` correspondant à l’ensemble d’albums pour que ceux-ci
+soient stockés dans un `tableau dynamique`,
+2. `Réécrire en pseudo code` les sous-programmes manipulant des fichiers.
 
 ### Etape 4 (Implémentation)
 1. Implémenter la partie `structure` : saisie des albums et affichage d’un
