@@ -10,7 +10,7 @@ d’ajouter un nouvel album, d’afficher un album ou de quitter le programme. E
 réalise la sauvegarde des albums dans le fichier.
 
 
-### Exercices
+## Exercices
 1. Définir les types de données nécessaires ;
 2. Définir l’analyse descendante.
 2.2 Conception détaillée 
@@ -27,7 +27,7 @@ album. Compiler, tester.
 2. Implémenter la partie ”fichier” : sauvegarde des albums dans un fichier et
 lecture d’une liste d’album dans un fichier. Compiler, tester.
 
-## Comment j'ai résonné.
+# Comment j'ai résonné.
 
 On nous demande d'abord de définir les types nécessaires, on sait qu'on as un album, qui contient un artiste/groupe, le nom de l'album, une année de sortie et les titres des différents sons.
 
