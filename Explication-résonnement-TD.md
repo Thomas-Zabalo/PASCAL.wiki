@@ -10,7 +10,7 @@ d’ajouter un nouvel album, d’afficher un album ou de quitter le programme. E
 réalise la sauvegarde des albums dans le fichier.
 
 
-## Exercices
+### Exercices
 1. Définir les types de données nécessaires ;
 2. Définir l’analyse descendante.
 2.2 Conception détaillée 
