@@ -1,4 +1,4 @@
-# Énoncé
+## Énoncé
 Nous allons écrire un programme qui permet de saisir des informations sur des albums
 de musique, qui seront ensuite stockées dans puis lues depuis un fichier (fichier type
 nommé musique.dat). Les informations que nous voulons conserver sur les albums sont :
@@ -10,24 +10,25 @@ d’ajouter un nouvel album, d’afficher un album ou de quitter le programme. E
 réalise la sauvegarde des albums dans le fichier.
 
 
-### Exercices
+### Etape 1 (Conception globale)
 1. Définir les types de données nécessaires ;
 2. Définir l’analyse descendante.
-2.2 Conception détaillée 
-### Exercices
+
+### Etape 2 (Conception détaillée)
 1. Ecrire en pseudo code les sous-programmes manipulant des fichiers.
-2. Conception détaillée 
-2. version tableau dynamique
-### Exercices
-1. Réécrire le type correspondant `a l’ensemble d’albums pour que ceux-ci
+
+### Etape 3 (Conception détaillée -v tableau dynamique)
+1. Réécrire le type correspondant à l’ensemble d’albums pour que ceux-ci
 soient stockés dans un tableau dynamique,
 2. Réécrire  en pseudo code les sous-programmes manipulant des fichiers.
-1. Implémenter la partie ”structure” : saisie des albums et affichage d’un
+
+### Etape 4 (Implémentation)
+1. Implémenter la partie `structure` : saisie des albums et affichage d’un
 album. Compiler, tester.
-2. Implémenter la partie ”fichier” : sauvegarde des albums dans un fichier et
+2. Implémenter la partie `fichier` : sauvegarde des albums dans un fichier et
 lecture d’une liste d’album dans un fichier. Compiler, tester.
 
-# Comment j'ai résonné.
+## Comment j'ai résonné.
 
 On nous demande d'abord de définir les types nécessaires, on sait qu'on as un album, qui contient un artiste/groupe, le nom de l'album, une année de sortie et les titres des différents sons.
 
