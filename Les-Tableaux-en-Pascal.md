@@ -45,7 +45,7 @@ Si je veux afficher tous mes projets, je peux utiliser une boucle **for** :
 var
   i: integer;
 begin
-  for i := 1 to 3 do
+  for i := 1 to Project.lenght do
   begin
     WriteLn('Projet ', i, ' : ', Projets[i].Nom);
   end;
